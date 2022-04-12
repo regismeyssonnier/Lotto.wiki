@@ -1,6 +1,6 @@
 This is the code who search the **5 numbers** + **1 star number**.
 
-
+```assembly
     is_in:
     	enter 0, 0
     
