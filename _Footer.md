@@ -1,0 +1,1 @@
+All these functions are defined in the **lotto.asm** file.
