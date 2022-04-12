@@ -1,6 +1,10 @@
 This is the code who search the **5 numbers** + **1 star number**.
 
+The function **is_in** searchs if the number is already selected.
+
+
 ```assembly
+
     is_in:
     	enter 0, 0
     
@@ -38,6 +42,7 @@ This is the code who search the **5 numbers** + **1 star number**.
     	ret
     
     ;-------------------------------------
+
     get_numbers:
     	enter 0, 0
     	
